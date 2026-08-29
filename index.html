@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny Asteroid Colony</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <h1>Tiny Asteroid Colony</h1>
+    <div class="row">
+      <button data-tool="dig" class="active">Dig</button>
+      <button data-tool="build">Build Tile</button>
+      <button data-tool="gen">O₂ Generator</button>
+      <button data-tool="farm">Farm</button>
+      <button data-tool="battery">Battery</button>
+      <button data-tool="wire">Wire</button>
+      <button data-tool="cancel">Cancel</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <p class="hint">Left click to place errands. Right click to inspect tile gas composition.</p>
+  </div>
+  <canvas id="game" width="1152" height="672"></canvas>
+  <div id="tooltip"></div>
+  <script src="game.js"></script>
+</body>
+</html>
